@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated": "2026-11-29T19:55+00:00",
+ "generated": "2026-11-29T22:42+00:00",
  "players": [
   {
    "id": 4701936,
@@ -3859,7 +3859,7 @@
    "team": "CAR",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 17.7,
+   "espn": 17.5,
    "kickoff": "2026-12-01T01:15Z",
    "usage": 21.8,
    "avg": 24.7,
