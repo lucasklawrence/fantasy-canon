@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated": "2026-11-27T04:24+00:00",
+ "generated": "2026-11-29T19:55+00:00",
  "players": [
   {
    "id": 4701936,
@@ -2762,32 +2762,18 @@
    "implied": 17.5
   },
   {
-   "id": 4038941,
-   "name": "Justin Herbert",
-   "team": "LAC",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "espn": 16.2,
-   "kickoff": "2026-11-29T21:05Z",
-   "usage": 9.4,
-   "avg": 14.2,
-   "targets": 0.0,
-   "carries": 5.9,
-   "implied": 16.5
-  },
-  {
    "id": 4685382,
    "name": "Omarion Hampton",
    "team": "LAC",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 13.6,
+   "espn": 14.0,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 9.0,
+   "usage": 9.2,
    "avg": 9.6,
    "targets": 1.3,
    "carries": 15.7,
-   "implied": 16.5
+   "implied": 16.8
   },
   {
    "id": 4612826,
@@ -2795,13 +2781,13 @@
    "team": "LAC",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 12.2,
+   "espn": 11.8,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 8.9,
+   "usage": 9.1,
    "avg": 9.0,
    "targets": 5.4,
    "carries": 0.0,
-   "implied": 16.5
+   "implied": 16.8
   },
   {
    "id": 4430968,
@@ -2809,41 +2795,13 @@
    "team": "LAC",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 7.2,
+   "espn": 10.0,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 5.3,
+   "usage": 5.4,
    "avg": 5.1,
    "targets": 2.2,
    "carries": 5.6,
-   "implied": 16.5
-  },
-  {
-   "id": 4686612,
-   "name": "Tre' Harris",
-   "team": "LAC",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 6.8,
-   "kickoff": "2026-11-29T21:05Z",
-   "usage": 5.3,
-   "avg": 7.0,
-   "targets": 4.0,
-   "carries": 0.0,
-   "implied": 16.5
-  },
-  {
-   "id": 3123076,
-   "name": "David Njoku",
-   "team": "LAC",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
-   "espn": 6.2,
-   "kickoff": "2026-11-29T21:05Z",
-   "usage": 5.3,
-   "avg": 5.6,
-   "targets": 3.9,
-   "carries": 0.0,
-   "implied": 16.5
+   "implied": 16.8
   },
   {
    "id": 4429025,
@@ -2851,27 +2809,41 @@
    "team": "LAC",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 6.1,
+   "espn": 6.9,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 3.3,
+   "usage": 3.4,
    "avg": 6.2,
    "targets": 2.3,
    "carries": 0.6,
-   "implied": 16.5
+   "implied": 16.8
   },
   {
-   "id": 4596334,
-   "name": "Keaton Mitchell",
+   "id": 4686612,
+   "name": "Tre' Harris",
    "team": "LAC",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "espn": 6.0,
+   "pos": "WR",
+   "status": "ACTIVE",
+   "espn": 6.5,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 3.3,
-   "avg": 3.8,
-   "targets": 1.8,
-   "carries": 2.7,
-   "implied": 16.5
+   "usage": 5.4,
+   "avg": 7.0,
+   "targets": 4.0,
+   "carries": 0.0,
+   "implied": 16.8
+  },
+  {
+   "id": 3123076,
+   "name": "David Njoku",
+   "team": "LAC",
+   "pos": "TE",
+   "status": "ACTIVE",
+   "espn": 6.1,
+   "kickoff": "2026-11-29T21:05Z",
+   "usage": 5.4,
+   "avg": 5.6,
+   "targets": 3.9,
+   "carries": 0.0,
+   "implied": 16.8
   },
   {
    "id": 4595342,
@@ -2881,11 +2853,39 @@
    "status": "ACTIVE",
    "espn": 2.5,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 3.7,
+   "usage": 3.8,
    "avg": 5.1,
    "targets": 2.8,
    "carries": 0.0,
-   "implied": 16.5
+   "implied": 16.8
+  },
+  {
+   "id": 4038941,
+   "name": "Justin Herbert",
+   "team": "LAC",
+   "pos": "QB",
+   "status": "OUT",
+   "espn": 0.0,
+   "kickoff": "2026-11-29T21:05Z",
+   "usage": 0.0,
+   "avg": 14.2,
+   "targets": 0.0,
+   "carries": 5.9,
+   "implied": 16.8
+  },
+  {
+   "id": 4596334,
+   "name": "Keaton Mitchell",
+   "team": "LAC",
+   "pos": "RB",
+   "status": "OUT",
+   "espn": 0.0,
+   "kickoff": "2026-11-29T21:05Z",
+   "usage": 0.0,
+   "avg": 3.8,
+   "targets": 1.8,
+   "carries": 2.7,
+   "implied": 16.8
   },
   {
    "id": 4240391,
@@ -2893,13 +2893,13 @@
    "team": "NE",
    "pos": "QB",
    "status": "ACTIVE",
-   "espn": 14.1,
+   "espn": 14.0,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 5.3,
+   "usage": 5.5,
    "avg": 3.1,
    "targets": 0.0,
    "carries": 2.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4569173,
@@ -2907,13 +2907,13 @@
    "team": "NE",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 13.0,
+   "espn": 13.1,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 8.4,
+   "usage": 8.7,
    "avg": 12.7,
    "targets": 2.7,
    "carries": 8.6,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4427095,
@@ -2921,13 +2921,13 @@
    "team": "NE",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 9.0,
+   "espn": 8.8,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 8.5,
+   "usage": 8.8,
    "avg": 9.6,
    "targets": 4.9,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 2991662,
@@ -2935,13 +2935,13 @@
    "team": "NE",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 8.4,
+   "espn": 8.3,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 9.4,
+   "usage": 9.8,
    "avg": 11.3,
    "targets": 5.9,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 3046439,
@@ -2949,13 +2949,13 @@
    "team": "NE",
    "pos": "TE",
    "status": "ACTIVE",
-   "espn": 7.2,
+   "espn": 7.1,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 6.1,
+   "usage": 6.3,
    "avg": 7.7,
    "targets": 3.4,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4831959,
@@ -2963,13 +2963,13 @@
    "team": "NE",
    "pos": "TE",
    "status": "ACTIVE",
-   "espn": 7.0,
+   "espn": 6.9,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 5.7,
+   "usage": 5.9,
    "avg": 6.5,
    "targets": 3.4,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4431431,
@@ -2977,13 +2977,13 @@
    "team": "NE",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 6.2,
+   "espn": 6.3,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 4.2,
+   "usage": 4.4,
    "avg": 4.8,
    "targets": 0.0,
    "carries": 8.2,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4695193,
@@ -2991,27 +2991,27 @@
    "team": "NE",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 5.0,
+   "espn": 4.8,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 5.0,
+   "usage": 5.2,
    "avg": 6.3,
    "targets": 3.0,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4047646,
    "name": "A.J. Brown",
    "team": "NE",
    "pos": "WR",
-   "status": "DOUBTFUL",
+   "status": "INJURY_RESERVE",
    "espn": 0.0,
    "kickoff": "2026-11-29T21:05Z",
-   "usage": 7.8,
+   "usage": 0.0,
    "avg": 6.0,
    "targets": 6.6,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4431452,
@@ -3025,7 +3025,7 @@
    "avg": 17.8,
    "targets": 0.0,
    "carries": 2.7,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4432710,
@@ -3039,7 +3039,7 @@
    "avg": 4.1,
    "targets": 1.5,
    "carries": 5.5,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4361432,
@@ -3053,7 +3053,7 @@
    "avg": 11.4,
    "targets": 3.5,
    "carries": 0.0,
-   "implied": 19.0
+   "implied": 19.8
   },
   {
    "id": 4361307,
@@ -3061,27 +3061,13 @@
    "team": "ARI",
    "pos": "TE",
    "status": "ACTIVE",
-   "espn": 14.6,
+   "espn": 14.4,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 13.9,
+   "usage": 14.3,
    "avg": 14.0,
    "targets": 9.5,
    "carries": 0.4,
-   "implied": 17.5
-  },
-  {
-   "id": 4430841,
-   "name": "Carson Beck",
-   "team": "ARI",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "espn": 11.9,
-   "kickoff": "2026-11-29T21:25Z",
-   "usage": 5.7,
-   "avg": 0.4,
-   "targets": 0.0,
-   "carries": 1.0,
-   "implied": 17.5
+   "implied": 18.0
   },
   {
    "id": 4373626,
@@ -3089,13 +3075,13 @@
    "team": "ARI",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 8.5,
+   "espn": 8.3,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 6.0,
+   "usage": 6.1,
    "avg": 11.6,
    "targets": 1.4,
    "carries": 8.8,
-   "implied": 17.5
+   "implied": 18.0
   },
   {
    "id": 4427728,
@@ -3103,13 +3089,13 @@
    "team": "ARI",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 8.3,
+   "espn": 8.2,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 5.0,
+   "usage": 5.1,
    "avg": 4.4,
    "targets": 1.9,
    "carries": 5.6,
-   "implied": 17.5
+   "implied": 18.0
   },
   {
    "id": 4870808,
@@ -3123,7 +3109,7 @@
    "avg": 8.2,
    "targets": 1.0,
    "carries": 12.1,
-   "implied": 17.5
+   "implied": 18.0
   },
   {
    "id": 4360761,
@@ -3137,7 +3123,7 @@
    "avg": 14.2,
    "targets": 9.6,
    "carries": 0.7,
-   "implied": 17.5
+   "implied": 18.0
   },
   {
    "id": 3045147,
@@ -3151,7 +3137,21 @@
    "avg": null,
    "targets": null,
    "carries": null,
-   "implied": 17.5
+   "implied": 18.0
+  },
+  {
+   "id": 4430841,
+   "name": "Carson Beck",
+   "team": "ARI",
+   "pos": "QB",
+   "status": "OUT",
+   "espn": 0.0,
+   "kickoff": "2026-11-29T21:25Z",
+   "usage": 0.0,
+   "avg": 0.4,
+   "targets": 0.0,
+   "carries": 1.0,
+   "implied": 18.0
   },
   {
    "id": 3045523,
@@ -3165,21 +3165,21 @@
    "avg": 7.4,
    "targets": 5.0,
    "carries": 0.0,
-   "implied": 17.5
+   "implied": 18.0
   },
   {
    "id": 4430878,
    "name": "Jaxon Smith-Njigba",
    "team": "SEA",
    "pos": "WR",
-   "status": "QUESTIONABLE",
-   "espn": 21.6,
+   "status": "ACTIVE",
+   "espn": 21.1,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 22.2,
+   "usage": 23.0,
    "avg": 24.6,
    "targets": 10.4,
    "carries": 0.2,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 3912547,
@@ -3187,13 +3187,13 @@
    "team": "SEA",
    "pos": "QB",
    "status": "ACTIVE",
-   "espn": 12.5,
+   "espn": 12.1,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 14.2,
+   "usage": 14.7,
    "avg": 12.7,
    "targets": 0.0,
    "carries": 1.9,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 4426385,
@@ -3201,13 +3201,13 @@
    "team": "SEA",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 11.7,
+   "espn": 11.6,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 9.9,
+   "usage": 10.3,
    "avg": 8.3,
    "targets": 1.6,
    "carries": 15.6,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 4685512,
@@ -3215,13 +3215,13 @@
    "team": "SEA",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 8.0,
+   "espn": 7.9,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 8.0,
+   "usage": 8.3,
    "avg": 7.5,
    "targets": 2.7,
    "carries": 8.8,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 4576297,
@@ -3229,13 +3229,13 @@
    "team": "SEA",
    "pos": "TE",
    "status": "ACTIVE",
-   "espn": 7.7,
+   "espn": 7.5,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 6.9,
+   "usage": 7.1,
    "avg": 8.2,
    "targets": 3.9,
    "carries": 1.2,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 4032473,
@@ -3243,13 +3243,13 @@
    "team": "SEA",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 6.3,
+   "espn": 6.2,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 4.9,
+   "usage": 5.1,
    "avg": 5.0,
    "targets": 3.7,
    "carries": 0.2,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 2977187,
@@ -3257,13 +3257,13 @@
    "team": "SEA",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 5.2,
+   "espn": 5.1,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 4.2,
+   "usage": 4.3,
    "avg": 7.1,
    "targets": 2.4,
    "carries": 0.0,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 4887558,
@@ -3273,25 +3273,25 @@
    "status": "ACTIVE",
    "espn": 0.0,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 12.6,
+   "usage": 13.1,
    "avg": 16.0,
    "targets": 1.5,
    "carries": 19.9,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 3924327,
    "name": "Drew Lock",
    "team": "SEA",
    "pos": "QB",
-   "status": "QUESTIONABLE",
+   "status": "ACTIVE",
    "espn": 0.0,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 14.5,
+   "usage": 15.0,
    "avg": 15.6,
    "targets": 0.0,
    "carries": 4.1,
-   "implied": 20.2
+   "implied": 21.0
   },
   {
    "id": 4429835,
@@ -3305,21 +3305,7 @@
    "avg": 3.0,
    "targets": 0.7,
    "carries": 1.8,
-   "implied": 20.2
-  },
-  {
-   "id": 4361741,
-   "name": "Brock Purdy",
-   "team": "SF",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "espn": 18.8,
-   "kickoff": "2026-11-29T21:25Z",
-   "usage": 19.2,
-   "avg": 22.8,
-   "targets": 0.0,
-   "carries": 2.2,
-   "implied": 23.2
+   "implied": 21.0
   },
   {
    "id": 3117251,
@@ -3329,11 +3315,25 @@
    "status": "ACTIVE",
    "espn": 18.1,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 19.0,
+   "usage": 16.9,
    "avg": 26.3,
    "targets": 3.7,
    "carries": 13.0,
-   "implied": 23.2
+   "implied": 19.5
+  },
+  {
+   "id": 4241464,
+   "name": "Mac Jones",
+   "team": "SF",
+   "pos": "QB",
+   "status": "ACTIVE",
+   "espn": 14.1,
+   "kickoff": "2026-11-29T21:25Z",
+   "usage": 1.6,
+   "avg": -0.1,
+   "targets": 0.0,
+   "carries": 2.8,
+   "implied": 19.5
   },
   {
    "id": 16737,
@@ -3341,13 +3341,13 @@
    "team": "SF",
    "pos": "WR",
    "status": "QUESTIONABLE",
-   "espn": 14.9,
+   "espn": 13.2,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 15.8,
+   "usage": 14.1,
    "avg": 18.6,
    "targets": 7.1,
    "carries": 0.0,
-   "implied": 23.2
+   "implied": 19.5
   },
   {
    "id": 3040151,
@@ -3355,13 +3355,13 @@
    "team": "SF",
    "pos": "TE",
    "status": "ACTIVE",
-   "espn": 13.0,
+   "espn": 12.3,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 14.0,
+   "usage": 12.5,
    "avg": 14.1,
    "targets": 6.3,
    "carries": 0.0,
-   "implied": 23.2
+   "implied": 19.5
   },
   {
    "id": 3126486,
@@ -3369,27 +3369,13 @@
    "team": "SF",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 10.9,
+   "espn": 9.9,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 11.1,
+   "usage": 9.9,
    "avg": 13.5,
    "targets": 3.7,
    "carries": 2.4,
-   "implied": 23.2
-  },
-  {
-   "id": 15818,
-   "name": "Keenan Allen",
-   "team": "SF",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 6.9,
-   "kickoff": "2026-11-29T21:25Z",
-   "usage": 9.3,
-   "avg": 8.9,
-   "targets": 5.3,
-   "carries": 0.0,
-   "implied": 23.2
+   "implied": 19.5
   },
   {
    "id": 4696044,
@@ -3397,27 +3383,41 @@
    "team": "SF",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 6.2,
+   "espn": 6.3,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 7.4,
+   "usage": 6.6,
    "avg": 8.8,
    "targets": 1.3,
    "carries": 9.1,
-   "implied": 23.2
+   "implied": 19.5
   },
   {
-   "id": 4431466,
-   "name": "Jordan Watkins",
+   "id": 15818,
+   "name": "Keenan Allen",
    "team": "SF",
    "pos": "WR",
-   "status": "QUESTIONABLE",
-   "espn": 1.1,
+   "status": "ACTIVE",
+   "espn": 5.9,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 6.1,
-   "avg": 9.2,
-   "targets": 2.7,
+   "usage": 8.3,
+   "avg": 8.9,
+   "targets": 5.3,
    "carries": 0.0,
-   "implied": 23.2
+   "implied": 19.5
+  },
+  {
+   "id": 4361741,
+   "name": "Brock Purdy",
+   "team": "SF",
+   "pos": "QB",
+   "status": "OUT",
+   "espn": 0.0,
+   "kickoff": "2026-11-29T21:25Z",
+   "usage": 0.0,
+   "avg": 22.8,
+   "targets": 0.0,
+   "carries": 2.2,
+   "implied": 19.5
   },
   {
    "id": 4710714,
@@ -3431,21 +3431,7 @@
    "avg": null,
    "targets": null,
    "carries": null,
-   "implied": 23.2
-  },
-  {
-   "id": 3043116,
-   "name": "Demarcus Robinson",
-   "team": "SF",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 0.0,
-   "kickoff": "2026-11-29T21:25Z",
-   "usage": 6.9,
-   "avg": 8.2,
-   "targets": 3.4,
-   "carries": 0.0,
-   "implied": 23.2
+   "implied": 19.5
   },
   {
    "id": 4428209,
@@ -3459,7 +3445,21 @@
    "avg": null,
    "targets": null,
    "carries": null,
-   "implied": 23.2
+   "implied": 19.5
+  },
+  {
+   "id": 3043116,
+   "name": "Demarcus Robinson",
+   "team": "SF",
+   "pos": "WR",
+   "status": "ACTIVE",
+   "espn": 0.0,
+   "kickoff": "2026-11-29T21:25Z",
+   "usage": 6.1,
+   "avg": 8.2,
+   "targets": 3.4,
+   "carries": 0.0,
+   "implied": 19.5
   },
   {
    "id": 3895856,
@@ -3473,21 +3473,21 @@
    "avg": null,
    "targets": null,
    "carries": null,
-   "implied": 23.2
+   "implied": 19.5
   },
   {
-   "id": 4241464,
-   "name": "Mac Jones",
+   "id": 4431466,
+   "name": "Jordan Watkins",
    "team": "SF",
-   "pos": "QB",
-   "status": "ACTIVE",
+   "pos": "WR",
+   "status": "OUT",
    "espn": 0.0,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 1.8,
-   "avg": -0.1,
-   "targets": 0.0,
-   "carries": 2.8,
-   "implied": 23.2
+   "usage": 0.0,
+   "avg": 9.2,
+   "targets": 2.7,
+   "carries": 0.0,
+   "implied": 19.5
   },
   {
    "id": 4426348,
@@ -3497,11 +3497,11 @@
    "status": "ACTIVE",
    "espn": 22.0,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 21.4,
+   "usage": 21.9,
    "avg": 16.8,
    "targets": 0.0,
    "carries": 6.7,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 2976212,
@@ -3511,11 +3511,11 @@
    "status": "ACTIVE",
    "espn": 12.6,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 13.4,
+   "usage": 13.7,
    "avg": 12.4,
    "targets": 7.0,
    "carries": 0.0,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 5081432,
@@ -3525,11 +3525,11 @@
    "status": "ACTIVE",
    "espn": 11.5,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 13.0,
+   "usage": 13.3,
    "avg": 12.3,
    "targets": 6.9,
    "carries": 0.0,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 4575131,
@@ -3539,11 +3539,11 @@
    "status": "ACTIVE",
    "espn": 11.4,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 11.0,
+   "usage": 11.3,
    "avg": 10.5,
    "targets": 2.1,
    "carries": 12.2,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 4360635,
@@ -3553,11 +3553,11 @@
    "status": "ACTIVE",
    "espn": 9.4,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 10.4,
+   "usage": 10.6,
    "avg": 8.0,
    "targets": 6.2,
    "carries": 0.0,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 3068267,
@@ -3567,25 +3567,25 @@
    "status": "ACTIVE",
    "espn": 9.0,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 8.8,
+   "usage": 9.0,
    "avg": 6.7,
    "targets": 3.0,
    "carries": 7.9,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 4567156,
    "name": "Treylon Burks",
    "team": "WSH",
    "pos": "WR",
-   "status": "QUESTIONABLE",
+   "status": "ACTIVE",
    "espn": 7.5,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 7.4,
+   "usage": 7.6,
    "avg": 7.8,
    "targets": 3.7,
    "carries": 0.0,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 4697815,
@@ -3595,11 +3595,11 @@
    "status": "ACTIVE",
    "espn": 1.7,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 6.1,
+   "usage": 6.3,
    "avg": 7.3,
    "targets": 1.5,
    "carries": 5.8,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 3121422,
@@ -3613,7 +3613,7 @@
    "avg": 10.7,
    "targets": 4.3,
    "carries": 0.0,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 2576980,
@@ -3623,11 +3623,11 @@
    "status": "ACTIVE",
    "espn": 0.0,
    "kickoff": "2026-11-29T21:25Z",
-   "usage": 10.0,
+   "usage": 10.2,
    "avg": 11.5,
    "targets": 0.0,
    "carries": 2.3,
-   "implied": 24.0
+   "implied": 24.5
   },
   {
    "id": 3122840,
@@ -3635,13 +3635,13 @@
    "team": "CLE",
    "pos": "QB",
    "status": "ACTIVE",
-   "espn": 19.9,
+   "espn": 19.0,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 17.9,
+   "usage": 17.7,
    "avg": 15.1,
    "targets": 0.0,
    "carries": 5.5,
-   "implied": 22.5
+   "implied": 21.8
   },
   {
    "id": 4685702,
@@ -3649,27 +3649,13 @@
    "team": "CLE",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 15.3,
+   "espn": 15.7,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 11.1,
+   "usage": 10.9,
    "avg": 13.0,
    "targets": 2.8,
    "carries": 12.4,
-   "implied": 22.5
-  },
-  {
-   "id": 4832800,
-   "name": "Denzel Boston",
-   "team": "CLE",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "espn": 13.0,
-   "kickoff": "2026-11-30T01:20Z",
-   "usage": 10.1,
-   "avg": 8.4,
-   "targets": 5.9,
-   "carries": 0.0,
-   "implied": 22.5
+   "implied": 21.8
   },
   {
    "id": 4870653,
@@ -3677,27 +3663,13 @@
    "team": "CLE",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 11.7,
+   "espn": 12.4,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 11.4,
+   "usage": 11.2,
    "avg": 15.1,
    "targets": 6.8,
    "carries": 1.0,
-   "implied": 22.5
-  },
-  {
-   "id": 5081397,
-   "name": "Dylan Sampson",
-   "team": "CLE",
-   "pos": "RB",
-   "status": "ACTIVE",
-   "espn": 11.4,
-   "kickoff": "2026-11-30T01:20Z",
-   "usage": 11.6,
-   "avg": 9.8,
-   "targets": 6.1,
-   "carries": 4.8,
-   "implied": 22.5
+   "implied": 21.8
   },
   {
    "id": 5083076,
@@ -3705,13 +3677,27 @@
    "team": "CLE",
    "pos": "TE",
    "status": "ACTIVE",
-   "espn": 11.1,
+   "espn": 11.5,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 14.6,
+   "usage": 14.4,
    "avg": 16.2,
    "targets": 7.5,
    "carries": 0.0,
-   "implied": 22.5
+   "implied": 21.8
+  },
+  {
+   "id": 5081397,
+   "name": "Dylan Sampson",
+   "team": "CLE",
+   "pos": "RB",
+   "status": "ACTIVE",
+   "espn": 11.5,
+   "kickoff": "2026-11-30T01:20Z",
+   "usage": 11.5,
+   "avg": 9.8,
+   "targets": 6.1,
+   "carries": 4.8,
+   "implied": 21.8
   },
   {
    "id": 4241463,
@@ -3719,13 +3705,27 @@
    "team": "CLE",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 5.2,
+   "espn": 8.1,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 5.5,
+   "usage": 5.4,
    "avg": 5.3,
    "targets": 3.4,
    "carries": 0.0,
-   "implied": 22.5
+   "implied": 21.8
+  },
+  {
+   "id": 4832800,
+   "name": "Denzel Boston",
+   "team": "CLE",
+   "pos": "WR",
+   "status": "QUESTIONABLE",
+   "espn": 0.0,
+   "kickoff": "2026-11-30T01:20Z",
+   "usage": 9.9,
+   "avg": 8.4,
+   "targets": 5.9,
+   "carries": 0.0,
+   "implied": 21.8
   },
   {
    "id": 4432762,
@@ -3735,25 +3735,11 @@
    "status": "ACTIVE",
    "espn": 0.0,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 10.0,
+   "usage": 9.8,
    "avg": 7.6,
    "targets": 0.0,
    "carries": 4.4,
-   "implied": 22.5
-  },
-  {
-   "id": 4837248,
-   "name": "Fernando Mendoza",
-   "team": "LV",
-   "pos": "QB",
-   "status": "ACTIVE",
-   "espn": 16.1,
-   "kickoff": "2026-11-30T01:20Z",
-   "usage": 12.4,
-   "avg": 13.0,
-   "targets": 0.0,
-   "carries": 4.0,
-   "implied": 18.0
+   "implied": 21.8
   },
   {
    "id": 4890973,
@@ -3761,27 +3747,27 @@
    "team": "LV",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 15.3,
+   "espn": 15.7,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 12.8,
+   "usage": 11.8,
    "avg": 13.9,
    "targets": 6.2,
    "carries": 8.5,
-   "implied": 18.0
+   "implied": 15.8
   },
   {
-   "id": 4432665,
-   "name": "Brock Bowers",
+   "id": 4837248,
+   "name": "Fernando Mendoza",
    "team": "LV",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
+   "pos": "QB",
+   "status": "ACTIVE",
    "espn": 15.1,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 11.0,
-   "avg": 16.9,
-   "targets": 6.0,
-   "carries": 0.3,
-   "implied": 18.0
+   "usage": 11.4,
+   "avg": 13.0,
+   "targets": 0.0,
+   "carries": 4.0,
+   "implied": 15.8
   },
   {
    "id": 4428718,
@@ -3789,55 +3775,13 @@
    "team": "LV",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 7.8,
+   "espn": 8.2,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 9.5,
+   "usage": 8.7,
    "avg": 4.6,
    "targets": 6.3,
    "carries": 0.0,
-   "implied": 18.0
-  },
-  {
-   "id": 4686658,
-   "name": "Mike Washington Jr.",
-   "team": "LV",
-   "pos": "RB",
-   "status": "ACTIVE",
-   "espn": 7.0,
-   "kickoff": "2026-11-30T01:20Z",
-   "usage": 4.6,
-   "avg": 4.0,
-   "targets": 0.3,
-   "carries": 9.7,
-   "implied": 18.0
-  },
-  {
-   "id": 4429086,
-   "name": "Michael Mayer",
-   "team": "LV",
-   "pos": "TE",
-   "status": "ACTIVE",
-   "espn": 5.7,
-   "kickoff": "2026-11-30T01:20Z",
-   "usage": 5.8,
-   "avg": 5.0,
-   "targets": 3.7,
-   "carries": 0.3,
-   "implied": 18.0
-  },
-  {
-   "id": 4382466,
-   "name": "Jalen Nailor",
-   "team": "LV",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 5.5,
-   "kickoff": "2026-11-30T01:20Z",
-   "usage": 4.8,
-   "avg": 5.0,
-   "targets": 4.4,
-   "carries": 0.0,
-   "implied": 18.0
+   "implied": 15.8
   },
   {
    "id": 4603186,
@@ -3845,13 +3789,69 @@
    "team": "LV",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 4.5,
+   "espn": 7.8,
    "kickoff": "2026-11-30T01:20Z",
-   "usage": 9.6,
+   "usage": 8.9,
    "avg": 8.1,
    "targets": 6.3,
    "carries": 0.0,
-   "implied": 18.0
+   "implied": 15.8
+  },
+  {
+   "id": 4429086,
+   "name": "Michael Mayer",
+   "team": "LV",
+   "pos": "TE",
+   "status": "ACTIVE",
+   "espn": 7.5,
+   "kickoff": "2026-11-30T01:20Z",
+   "usage": 5.3,
+   "avg": 5.0,
+   "targets": 3.7,
+   "carries": 0.3,
+   "implied": 15.8
+  },
+  {
+   "id": 4686658,
+   "name": "Mike Washington Jr.",
+   "team": "LV",
+   "pos": "RB",
+   "status": "ACTIVE",
+   "espn": 7.4,
+   "kickoff": "2026-11-30T01:20Z",
+   "usage": 4.2,
+   "avg": 4.0,
+   "targets": 0.3,
+   "carries": 9.7,
+   "implied": 15.8
+  },
+  {
+   "id": 4382466,
+   "name": "Jalen Nailor",
+   "team": "LV",
+   "pos": "WR",
+   "status": "ACTIVE",
+   "espn": 7.0,
+   "kickoff": "2026-11-30T01:20Z",
+   "usage": 4.5,
+   "avg": 5.0,
+   "targets": 4.4,
+   "carries": 0.0,
+   "implied": 15.8
+  },
+  {
+   "id": 4432665,
+   "name": "Brock Bowers",
+   "team": "LV",
+   "pos": "TE",
+   "status": "QUESTIONABLE",
+   "espn": 0.0,
+   "kickoff": "2026-11-30T01:20Z",
+   "usage": 10.2,
+   "avg": 16.9,
+   "targets": 6.0,
+   "carries": 0.3,
+   "implied": 15.8
   },
   {
    "id": 4241416,
@@ -3859,9 +3859,9 @@
    "team": "CAR",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 17.0,
+   "espn": 17.7,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 21.6,
+   "usage": 21.8,
    "avg": 24.7,
    "targets": 3.3,
    "carries": 24.3,
@@ -3875,7 +3875,7 @@
    "status": "ACTIVE",
    "espn": 14.2,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 14.6,
+   "usage": 14.7,
    "avg": 13.7,
    "targets": 0.0,
    "carries": 1.3,
@@ -3886,10 +3886,10 @@
    "name": "Tetairoa McMillan",
    "team": "CAR",
    "pos": "WR",
-   "status": "QUESTIONABLE",
+   "status": "ACTIVE",
    "espn": 13.4,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 13.1,
+   "usage": 13.2,
    "avg": 13.2,
    "targets": 8.0,
    "carries": 0.0,
@@ -3914,10 +3914,10 @@
    "name": "Darren Waller",
    "team": "CAR",
    "pos": "TE",
-   "status": "QUESTIONABLE",
+   "status": "ACTIVE",
    "espn": 7.2,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 8.6,
+   "usage": 8.7,
    "avg": 9.2,
    "targets": 4.6,
    "carries": 0.0,
@@ -3928,7 +3928,7 @@
    "name": "Tommy Tremble",
    "team": "CAR",
    "pos": "TE",
-   "status": "QUESTIONABLE",
+   "status": "ACTIVE",
    "espn": 5.8,
    "kickoff": "2026-12-01T01:15Z",
    "usage": 6.0,
@@ -3943,7 +3943,7 @@
    "team": "CAR",
    "pos": "RB",
    "status": "INJURY_RESERVE",
-   "espn": 4.2,
+   "espn": 0.0,
    "kickoff": "2026-12-01T01:15Z",
    "usage": 0.0,
    "avg": 4.7,
@@ -3959,7 +3959,7 @@
    "status": "ACTIVE",
    "espn": 21.0,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 20.6,
+   "usage": 20.8,
    "avg": 23.1,
    "targets": 3.3,
    "carries": 21.0,
@@ -3973,7 +3973,7 @@
    "status": "ACTIVE",
    "espn": 14.3,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 11.5,
+   "usage": 11.6,
    "avg": 8.7,
    "targets": 0.0,
    "carries": 3.6,
@@ -3985,9 +3985,9 @@
    "team": "TB",
    "pos": "WR",
    "status": "ACTIVE",
-   "espn": 10.3,
+   "espn": 10.4,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 11.4,
+   "usage": 11.5,
    "avg": 11.4,
    "targets": 7.6,
    "carries": 0.4,
@@ -4001,7 +4001,7 @@
    "status": "ACTIVE",
    "espn": 9.2,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 10.2,
+   "usage": 10.3,
    "avg": 10.8,
    "targets": 3.1,
    "carries": 9.5,
@@ -4015,7 +4015,7 @@
    "status": "ACTIVE",
    "espn": 7.3,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 5.7,
+   "usage": 5.8,
    "avg": 2.4,
    "targets": 4.0,
    "carries": 0.0,
@@ -4026,8 +4026,8 @@
    "name": "Tez Johnson",
    "team": "TB",
    "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 6.4,
+   "status": "QUESTIONABLE",
+   "espn": 6.5,
    "kickoff": "2026-12-01T01:15Z",
    "usage": 5.7,
    "avg": 6.5,
@@ -4043,7 +4043,7 @@
    "status": "ACTIVE",
    "espn": 6.0,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 4.7,
+   "usage": 4.8,
    "avg": 4.0,
    "targets": 2.8,
    "carries": 0.3,
@@ -4057,7 +4057,7 @@
    "status": "ACTIVE",
    "espn": 5.8,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 6.1,
+   "usage": 6.2,
    "avg": 5.7,
    "targets": 3.4,
    "carries": 0.0,
@@ -4085,7 +4085,7 @@
    "status": "ACTIVE",
    "espn": 0.0,
    "kickoff": "2026-12-01T01:15Z",
-   "usage": 9.5,
+   "usage": 9.6,
    "avg": 9.0,
    "targets": 0.3,
    "carries": 4.2,
