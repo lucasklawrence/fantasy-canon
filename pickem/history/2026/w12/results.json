@@ -8,10 +8,10 @@
    "kickoff": "2026-11-30T01:20Z",
    "away": "LV",
    "home": "CLE",
-   "winner": null,
+   "winner": "away",
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "16",
+    "home": "13"
    },
    "fav": "home",
    "fav_p": 0.695,
@@ -533,7 +533,7 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.605,
+   "fav_p": 0.606,
    "fpi_fav": "home",
    "flags": [
     {
@@ -543,7 +543,7 @@
      "vs_fav": true
     }
    ],
-   "snapshot": "2026-11-29T22:42+00:00"
+   "snapshot": "2026-11-30T01:36+00:00"
   }
  ]
 }
