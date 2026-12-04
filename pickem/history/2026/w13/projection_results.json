@@ -1,0 +1,219 @@
+{
+ "season": 2026,
+ "week": 13,
+ "backtest": false,
+ "summary": {
+  "n": 15,
+  "espn": 2.84,
+  "usage": 4.63,
+  "blend": 3.66,
+  "lean": 3.29,
+  "avg": 4.45,
+  "disagreements": 4,
+  "usage_closer": 0,
+  "below_rate": 0.667,
+  "fade": 0,
+  "fade_hit": 0,
+  "boost": 4,
+  "boost_hit": 1
+ },
+ "by_pos": {
+  "QB": {
+   "n": 2,
+   "espn": 1.6,
+   "usage": 3.55,
+   "blend": 2.58,
+   "lean": 2.19,
+   "avg": 4.15,
+   "disagreements": 1,
+   "usage_closer": 0,
+   "below_rate": 1.0,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 1,
+   "boost_hit": 0
+  },
+  "RB": {
+   "n": 4,
+   "espn": 4.33,
+   "usage": 9.2,
+   "blend": 6.61,
+   "lean": 5.58,
+   "avg": 8.18,
+   "disagreements": 3,
+   "usage_closer": 0,
+   "below_rate": 0.75,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 3,
+   "boost_hit": 1
+  },
+  "WR": {
+   "n": 6,
+   "espn": 2.73,
+   "usage": 2.78,
+   "blend": 2.68,
+   "lean": 2.66,
+   "avg": 2.43,
+   "disagreements": 0,
+   "usage_closer": 0,
+   "below_rate": 0.5,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 0,
+   "boost_hit": 0
+  },
+  "TE": {
+   "n": 3,
+   "espn": 1.9,
+   "usage": 2.97,
+   "blend": 2.43,
+   "lean": 2.22,
+   "avg": 3.7,
+   "disagreements": 0,
+   "usage_closer": 0,
+   "below_rate": 0.667,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 0,
+   "boost_hit": 0
+  }
+ },
+ "players": [
+  {
+   "id": 4567048,
+   "name": "Kenneth Walker III",
+   "pos": "RB",
+   "espn": 18.4,
+   "usage": 22.1,
+   "avg": 21.6,
+   "actual": 19.0
+  },
+  {
+   "id": 3139477,
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "espn": 14.6,
+   "usage": 18.9,
+   "avg": 21.0,
+   "actual": 13.2
+  },
+  {
+   "id": 15847,
+   "name": "Travis Kelce",
+   "pos": "TE",
+   "espn": 11.2,
+   "usage": 12.3,
+   "avg": 14.7,
+   "actual": 6.4
+  },
+  {
+   "id": 4428331,
+   "name": "Rashee Rice",
+   "pos": "WR",
+   "espn": 10.3,
+   "usage": 10.8,
+   "avg": 9.6,
+   "actual": 9.2
+  },
+  {
+   "id": 4688813,
+   "name": "Josh Downs",
+   "pos": "WR",
+   "espn": 7.3,
+   "usage": 8.4,
+   "avg": 9.2,
+   "actual": 16.6
+  },
+  {
+   "id": 4832955,
+   "name": "Emmett Johnson",
+   "pos": "RB",
+   "espn": 6.9,
+   "usage": 21.5,
+   "avg": 22.1,
+   "actual": 6.0
+  },
+  {
+   "id": 4683062,
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "espn": 6.0,
+   "usage": 5.4,
+   "avg": 5.7,
+   "actual": 8.5
+  },
+  {
+   "id": 4912218,
+   "name": "Cyrus Allen",
+   "pos": "WR",
+   "espn": 3.2,
+   "usage": 4.4,
+   "avg": 5.3,
+   "actual": 3.5
+  },
+  {
+   "id": 4430737,
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "espn": 16.0,
+   "usage": 14.4,
+   "avg": 10.9,
+   "actual": 2.5
+  },
+  {
+   "id": 4429096,
+   "name": "Blake Corum",
+   "pos": "RB",
+   "espn": 15.3,
+   "usage": 19.3,
+   "avg": 18.6,
+   "actual": 13.0
+  },
+  {
+   "id": 12483,
+   "name": "Matthew Stafford",
+   "pos": "QB",
+   "espn": 12.0,
+   "usage": 11.6,
+   "avg": 10.7,
+   "actual": 10.2
+  },
+  {
+   "id": 4710855,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "espn": 8.3,
+   "usage": 6.1,
+   "avg": 6.5,
+   "actual": 6.3
+  },
+  {
+   "id": 4242557,
+   "name": "Colby Parkinson",
+   "pos": "TE",
+   "espn": 6.8,
+   "usage": 4.3,
+   "avg": 5.0,
+   "actual": 6.9
+  },
+  {
+   "id": 2573401,
+   "name": "Tyler Higbee",
+   "pos": "TE",
+   "espn": 6.1,
+   "usage": 5.7,
+   "avg": 4.4,
+   "actual": 5.3
+  },
+  {
+   "id": 4360797,
+   "name": "Tutu Atwell",
+   "pos": "WR",
+   "espn": 3.3,
+   "usage": 4.8,
+   "avg": 4.1,
+   "actual": 2.1
+  }
+ ]
+}
