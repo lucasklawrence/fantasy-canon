@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "generated": "2026-12-07T01:28+00:00",
+ "generated": "2026-12-07T04:29+00:00",
  "players": [
   {
    "id": 4567048,
@@ -3427,11 +3427,11 @@
    "status": "ACTIVE",
    "espn": 20.4,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 22.6,
+   "usage": 22.8,
    "avg": 26.1,
    "targets": 11.8,
    "carries": 0.0,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 2577417,
@@ -3441,11 +3441,11 @@
    "status": "ACTIVE",
    "espn": 17.3,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 20.0,
+   "usage": 20.2,
    "avg": 28.8,
    "targets": 0.0,
    "carries": 3.0,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 4361579,
@@ -3455,11 +3455,11 @@
    "status": "ACTIVE",
    "espn": 14.9,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 20.9,
+   "usage": 21.1,
    "avg": 21.9,
    "targets": 2.8,
    "carries": 22.2,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 4426354,
@@ -3469,11 +3469,11 @@
    "status": "ACTIVE",
    "espn": 14.9,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 19.8,
+   "usage": 20.0,
    "avg": 21.4,
    "targets": 10.6,
    "carries": 0.3,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 5083754,
@@ -3483,11 +3483,11 @@
    "status": "ACTIVE",
    "espn": 7.0,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 6.6,
+   "usage": 6.7,
    "avg": 10.4,
    "targets": 3.5,
    "carries": 0.1,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 4242355,
@@ -3501,7 +3501,7 @@
    "avg": 4.6,
    "targets": 2.3,
    "carries": 0.0,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 3676833,
@@ -3515,7 +3515,7 @@
    "avg": 6.0,
    "targets": 2.1,
    "carries": 1.2,
-   "implied": 22.2
+   "implied": 22.5
   },
   {
    "id": 4430878,
@@ -3525,11 +3525,11 @@
    "status": "ACTIVE",
    "espn": 24.9,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 26.6,
+   "usage": 26.4,
    "avg": 23.4,
    "targets": 9.3,
    "carries": 0.0,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 3912547,
@@ -3539,11 +3539,11 @@
    "status": "ACTIVE",
    "espn": 17.9,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 17.3,
+   "usage": 17.2,
    "avg": 14.4,
    "targets": 0.0,
    "carries": 2.0,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 4426385,
@@ -3553,11 +3553,11 @@
    "status": "ACTIVE",
    "espn": 16.1,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 13.5,
+   "usage": 13.4,
    "avg": 8.7,
    "targets": 2.0,
    "carries": 15.8,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 4576297,
@@ -3571,7 +3571,7 @@
    "avg": 7.5,
    "targets": 4.6,
    "carries": 0.6,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 4887558,
@@ -3581,11 +3581,11 @@
    "status": "ACTIVE",
    "espn": 8.8,
    "kickoff": "2026-12-08T01:15Z",
-   "usage": 16.6,
+   "usage": 16.5,
    "avg": 16.0,
    "targets": 1.5,
    "carries": 19.9,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 2977187,
@@ -3599,7 +3599,7 @@
    "avg": 9.5,
    "targets": 3.4,
    "carries": 0.0,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 4032473,
@@ -3613,7 +3613,7 @@
    "avg": 3.9,
    "targets": 2.4,
    "carries": 0.1,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 4685512,
@@ -3627,7 +3627,7 @@
    "avg": 8.3,
    "targets": 1.9,
    "carries": 8.7,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 3924327,
@@ -3641,7 +3641,7 @@
    "avg": 15.6,
    "targets": 0.0,
    "carries": 4.1,
-   "implied": 29.2
+   "implied": 29.0
   },
   {
    "id": 4429835,
@@ -3655,7 +3655,7 @@
    "avg": 3.0,
    "targets": 0.7,
    "carries": 1.8,
-   "implied": 29.2
+   "implied": 29.0
   }
  ]
 }
