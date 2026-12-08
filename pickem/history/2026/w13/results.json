@@ -1,8 +1,37 @@
 {
  "season": 2026,
  "week": 13,
- "complete": false,
+ "complete": true,
  "games": [
+  {
+   "id": "401873096",
+   "kickoff": "2026-12-04T01:15Z",
+   "away": "KC",
+   "home": "LAR",
+   "winner": "away",
+   "score": {
+    "away": "17",
+    "home": "10"
+   },
+   "fav": "away",
+   "fav_p": 0.543,
+   "fpi_fav": "home",
+   "flags": [
+    {
+     "kind": "flip",
+     "side": "away",
+     "sev": "high",
+     "vs_fav": false
+    },
+    {
+     "kind": "move",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    }
+   ],
+   "snapshot": "2026-12-02T12:16+00:00"
+  },
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
@@ -382,46 +411,17 @@
    "snapshot": "2026-12-06T22:48+00:00"
   },
   {
-   "id": "401873096",
-   "kickoff": "2026-12-04T01:15Z",
-   "away": "KC",
-   "home": "LAR",
-   "winner": "away",
-   "score": {
-    "away": "17",
-    "home": "10"
-   },
-   "fav": "away",
-   "fav_p": 0.543,
-   "fpi_fav": "home",
-   "flags": [
-    {
-     "kind": "flip",
-     "side": "away",
-     "sev": "high",
-     "vs_fav": false
-    },
-    {
-     "kind": "move",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": false
-    }
-   ],
-   "snapshot": "2026-12-02T12:16+00:00"
-  },
-  {
    "id": "401873108",
    "kickoff": "2026-12-08T01:15Z",
    "away": "DAL",
    "home": "SEA",
-   "winner": null,
+   "winner": "home",
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "10",
+    "home": "36"
    },
    "fav": "home",
-   "fav_p": 0.737,
+   "fav_p": 0.725,
    "fpi_fav": "home",
    "flags": [
     {
@@ -461,7 +461,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-07T01:28+00:00"
+   "snapshot": "2026-12-07T04:29+00:00"
   }
  ]
 }
