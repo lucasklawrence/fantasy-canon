@@ -1,0 +1,201 @@
+{
+ "season": 2026,
+ "week": 14,
+ "backtest": false,
+ "summary": {
+  "n": 13,
+  "espn": 3.79,
+  "usage": 4.25,
+  "blend": 4.02,
+  "lean": 3.93,
+  "avg": 4.52,
+  "disagreements": 3,
+  "usage_closer": 1,
+  "below_rate": 0.692,
+  "fade": 2,
+  "fade_hit": 1,
+  "boost": 1,
+  "boost_hit": 0
+ },
+ "by_pos": {
+  "QB": {
+   "n": 2,
+   "espn": 11.5,
+   "usage": 9.95,
+   "blend": 10.72,
+   "lean": 11.04,
+   "avg": 8.6,
+   "disagreements": 1,
+   "usage_closer": 1,
+   "below_rate": 1.0,
+   "fade": 1,
+   "fade_hit": 1,
+   "boost": 0,
+   "boost_hit": 0
+  },
+  "RB": {
+   "n": 4,
+   "espn": 3.43,
+   "usage": 2.55,
+   "blend": 2.99,
+   "lean": 3.16,
+   "avg": 5.15,
+   "disagreements": 0,
+   "usage_closer": 0,
+   "below_rate": 0.75,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 0,
+   "boost_hit": 0
+  },
+  "WR": {
+   "n": 5,
+   "espn": 2.12,
+   "usage": 4.46,
+   "blend": 3.29,
+   "lean": 2.82,
+   "avg": 3.66,
+   "disagreements": 2,
+   "usage_closer": 0,
+   "below_rate": 0.6,
+   "fade": 1,
+   "fade_hit": 0,
+   "boost": 1,
+   "boost_hit": 0
+  },
+  "TE": {
+   "n": 2,
+   "espn": 1.0,
+   "usage": 1.4,
+   "blend": 1.2,
+   "lean": 1.12,
+   "avg": 1.3,
+   "disagreements": 0,
+   "usage_closer": 0,
+   "below_rate": 0.5,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 0,
+   "boost_hit": 0
+  }
+ },
+ "players": [
+  {
+   "id": 4262921,
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "espn": 19.8,
+   "usage": 25.5,
+   "avg": 21.6,
+   "actual": 15.3
+  },
+  {
+   "id": 14880,
+   "name": "Kirk Cousins",
+   "pos": "QB",
+   "espn": 15.9,
+   "usage": 16.5,
+   "avg": 13.4,
+   "actual": 4.5
+  },
+  {
+   "id": 4036133,
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "espn": 11.6,
+   "usage": 11.0,
+   "avg": 12.0,
+   "actual": 9.8
+  },
+  {
+   "id": 3042519,
+   "name": "Aaron Jones Sr.",
+   "pos": "RB",
+   "espn": 10.7,
+   "usage": 9.7,
+   "avg": 13.7,
+   "actual": 9.7
+  },
+  {
+   "id": 4360569,
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "espn": 10.2,
+   "usage": 9.5,
+   "avg": 8.9,
+   "actual": 11.0
+  },
+  {
+   "id": 4429205,
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "espn": 9.7,
+   "usage": 7.4,
+   "avg": 6.7,
+   "actual": 10.0
+  },
+  {
+   "id": 4569173,
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "espn": 16.5,
+   "usage": 13.9,
+   "avg": 18.5,
+   "actual": 7.5
+  },
+  {
+   "id": 4240391,
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "espn": 14.4,
+   "usage": 10.7,
+   "avg": 11.1,
+   "actual": 2.8
+  },
+  {
+   "id": 4361432,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "espn": 9.2,
+   "usage": 4.6,
+   "avg": 10.4,
+   "actual": 9.4
+  },
+  {
+   "id": 2991662,
+   "name": "Mack Hollins",
+   "pos": "WR",
+   "espn": 8.8,
+   "usage": 7.6,
+   "avg": 10.9,
+   "actual": 3.4
+  },
+  {
+   "id": 4427095,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "espn": 8.3,
+   "usage": 8.6,
+   "avg": 8.3,
+   "actual": 8.1
+  },
+  {
+   "id": 3046439,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "espn": 7.1,
+   "usage": 5.7,
+   "avg": 7.7,
+   "actual": 7.3
+  },
+  {
+   "id": 4431431,
+   "name": "Corey Kiner",
+   "pos": "RB",
+   "espn": 4.0,
+   "usage": 3.4,
+   "avg": 4.6,
+   "actual": 1.1
+  }
+ ]
+}
