@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated": "2026-12-11T11:40+00:00",
+ "generated": "2026-12-14T06:29+00:00",
  "players": [
   {
    "id": 4262921,
@@ -3593,139 +3593,27 @@
    "team": "JAX",
    "pos": "QB",
    "status": "ACTIVE",
-   "espn": 15.3,
+   "espn": 15.4,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 21.5,
+   "usage": 21.0,
    "avg": 16.6,
    "targets": 0.0,
    "carries": 3.6,
-   "implied": 22.5
-  },
-  {
-   "id": 4432620,
-   "name": "Parker Washington",
-   "team": "JAX",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "espn": 14.6,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 21.3,
-   "avg": 16.1,
-   "targets": 11.1,
-   "carries": 0.1,
-   "implied": 22.5
+   "implied": 21.8
   },
   {
    "id": 3916433,
    "name": "Jakobi Meyers",
    "team": "JAX",
    "pos": "WR",
-   "status": "QUESTIONABLE",
-   "espn": 9.6,
+   "status": "ACTIVE",
+   "espn": 12.5,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 18.7,
+   "usage": 18.2,
    "avg": 12.1,
    "targets": 11.0,
    "carries": 0.1,
-   "implied": 22.5
-  },
-  {
-   "id": 2576336,
-   "name": "Ameer Abdullah",
-   "team": "JAX",
-   "pos": "RB",
-   "status": "ACTIVE",
-   "espn": 8.9,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 6.3,
-   "avg": 5.1,
-   "targets": 1.4,
-   "carries": 7.9,
-   "implied": 22.5
-  },
-  {
-   "id": 4362619,
-   "name": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "pos": "RB",
-   "status": "ACTIVE",
-   "espn": 7.9,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 7.6,
-   "avg": 7.7,
-   "targets": 0.9,
-   "carries": 7.6,
-   "implied": 22.5
-  },
-  {
-   "id": 4430539,
-   "name": "Brenton Strange",
-   "team": "JAX",
-   "pos": "TE",
-   "status": "ACTIVE",
-   "espn": 7.2,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 7.3,
-   "avg": 7.1,
-   "targets": 3.7,
-   "carries": 0.0,
-   "implied": 22.5
-  },
-  {
-   "id": 4879194,
-   "name": "Josh Cameron",
-   "team": "JAX",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 5.4,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 11.3,
-   "avg": 9.3,
-   "targets": 5.9,
-   "carries": 0.0,
-   "implied": 22.5
-  },
-  {
-   "id": 4432773,
-   "name": "Brian Thomas Jr.",
-   "team": "JAX",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 3.7,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 4.6,
-   "avg": 4.1,
-   "targets": 2.8,
-   "carries": 0.0,
-   "implied": 22.5
-  },
-  {
-   "id": 4685415,
-   "name": "Travis Hunter",
-   "team": "JAX",
-   "pos": "WR",
-   "status": "ACTIVE",
-   "espn": 3.1,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 4.5,
-   "avg": 3.0,
-   "targets": 2.2,
-   "carries": 0.6,
-   "implied": 22.5
-  },
-  {
-   "id": 4686248,
-   "name": "Nate Boerkircher",
-   "team": "JAX",
-   "pos": "TE",
-   "status": "ACTIVE",
-   "espn": 2.8,
-   "kickoff": "2026-12-15T01:15Z",
-   "usage": 4.5,
-   "avg": 3.6,
-   "targets": 2.2,
-   "carries": 0.0,
-   "implied": 22.5
+   "implied": 21.8
   },
   {
    "id": 4882093,
@@ -3733,13 +3621,69 @@
    "team": "JAX",
    "pos": "RB",
    "status": "QUESTIONABLE",
-   "espn": 0.0,
+   "espn": 12.3,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 15.2,
+   "usage": 14.9,
    "avg": 16.9,
    "targets": 2.6,
    "carries": 15.8,
-   "implied": 22.5
+   "implied": 21.8
+  },
+  {
+   "id": 4879194,
+   "name": "Josh Cameron",
+   "team": "JAX",
+   "pos": "WR",
+   "status": "ACTIVE",
+   "espn": 9.5,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 11.0,
+   "avg": 9.3,
+   "targets": 5.9,
+   "carries": 0.0,
+   "implied": 21.8
+  },
+  {
+   "id": 4430539,
+   "name": "Brenton Strange",
+   "team": "JAX",
+   "pos": "TE",
+   "status": "ACTIVE",
+   "espn": 7.7,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 7.1,
+   "avg": 7.1,
+   "targets": 3.7,
+   "carries": 0.0,
+   "implied": 21.8
+  },
+  {
+   "id": 4432773,
+   "name": "Brian Thomas Jr.",
+   "team": "JAX",
+   "pos": "WR",
+   "status": "ACTIVE",
+   "espn": 5.9,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 4.5,
+   "avg": 4.1,
+   "targets": 2.8,
+   "carries": 0.0,
+   "implied": 21.8
+  },
+  {
+   "id": 4685415,
+   "name": "Travis Hunter",
+   "team": "JAX",
+   "pos": "WR",
+   "status": "ACTIVE",
+   "espn": 4.8,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 4.4,
+   "avg": 3.0,
+   "targets": 2.2,
+   "carries": 0.6,
+   "implied": 21.8
   },
   {
    "id": 4241985,
@@ -3747,13 +3691,55 @@
    "team": "JAX",
    "pos": "RB",
    "status": "ACTIVE",
-   "espn": 0.0,
+   "espn": 3.4,
    "kickoff": "2026-12-15T01:15Z",
    "usage": null,
    "avg": null,
    "targets": null,
    "carries": null,
-   "implied": 22.5
+   "implied": 21.8
+  },
+  {
+   "id": 2576336,
+   "name": "Ameer Abdullah",
+   "team": "JAX",
+   "pos": "RB",
+   "status": "ACTIVE",
+   "espn": 2.4,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 6.2,
+   "avg": 5.1,
+   "targets": 1.4,
+   "carries": 7.9,
+   "implied": 21.8
+  },
+  {
+   "id": 4432620,
+   "name": "Parker Washington",
+   "team": "JAX",
+   "pos": "WR",
+   "status": "OUT",
+   "espn": 0.0,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 0.0,
+   "avg": 16.1,
+   "targets": 11.1,
+   "carries": 0.1,
+   "implied": 21.8
+  },
+  {
+   "id": 4362619,
+   "name": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "pos": "RB",
+   "status": "ACTIVE",
+   "espn": 0.0,
+   "kickoff": "2026-12-15T01:15Z",
+   "usage": 7.5,
+   "avg": 7.7,
+   "targets": 0.9,
+   "carries": 7.6,
+   "implied": 21.8
   },
   {
    "id": 4569987,
@@ -3763,11 +3749,11 @@
    "status": "ACTIVE",
    "espn": 12.9,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 11.0,
+   "usage": 10.8,
    "avg": 7.8,
    "targets": 3.0,
    "carries": 15.7,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 3116407,
@@ -3777,11 +3763,11 @@
    "status": "ACTIVE",
    "espn": 10.9,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 7.2,
+   "usage": 7.1,
    "avg": 6.0,
    "targets": 0.0,
    "carries": 2.4,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4047650,
@@ -3791,11 +3777,11 @@
    "status": "ACTIVE",
    "espn": 9.9,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 6.2,
+   "usage": 6.1,
    "avg": 9.8,
    "targets": 5.4,
    "carries": 0.0,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4038815,
@@ -3809,7 +3795,7 @@
    "avg": 4.9,
    "targets": 1.9,
    "carries": 5.6,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4361411,
@@ -3819,11 +3805,11 @@
    "status": "ACTIVE",
    "espn": 6.6,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 6.7,
+   "usage": 6.6,
    "avg": 8.6,
    "targets": 4.0,
    "carries": 0.2,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4685261,
@@ -3837,7 +3823,7 @@
    "avg": 4.8,
    "targets": 3.7,
    "carries": 0.5,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4035687,
@@ -3847,25 +3833,25 @@
    "status": "ACTIVE",
    "espn": 4.5,
    "kickoff": "2026-12-15T01:15Z",
-   "usage": 3.5,
+   "usage": 3.4,
    "avg": 3.4,
    "targets": 2.7,
    "carries": 0.0,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4430802,
    "name": "Darnell Washington",
    "team": "PIT",
    "pos": "TE",
-   "status": "QUESTIONABLE",
+   "status": "ACTIVE",
    "espn": 4.4,
    "kickoff": "2026-12-15T01:15Z",
    "usage": 4.4,
    "avg": 6.4,
    "targets": 2.8,
    "carries": 0.0,
-   "implied": 16.0
+   "implied": 15.8
   },
   {
    "id": 4431492,
@@ -3879,7 +3865,7 @@
    "avg": 4.0,
    "targets": 2.0,
    "carries": 0.0,
-   "implied": 16.0
+   "implied": 15.8
   }
  ]
 }
