@@ -10,11 +10,11 @@
    "home": "LAC",
    "winner": null,
    "score": {
-    "away": "0",
+    "away": "7",
     "home": "0"
    },
    "fav": "away",
-   "fav_p": 0.831,
+   "fav_p": 0.822,
    "fpi_fav": "away",
    "flags": [
     {
@@ -30,7 +30,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873125",
@@ -43,7 +43,7 @@
     "home": "0"
    },
    "fav": "away",
-   "fav_p": 0.834,
+   "fav_p": 0.833,
    "fpi_fav": "away",
    "flags": [
     {
@@ -59,7 +59,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873126",
@@ -72,10 +72,10 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.589,
+   "fav_p": 0.591,
    "fpi_fav": "home",
    "flags": [],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873133",
@@ -88,23 +88,17 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.867,
+   "fav_p": 0.862,
    "fpi_fav": "home",
    "flags": [
     {
-     "kind": "new_starters",
-     "side": "home",
+     "kind": "qb",
+     "side": "away",
      "sev": "med",
-     "vs_fav": true
-    },
-    {
-     "kind": "weather",
-     "side": "both",
-     "sev": "low",
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873131",
@@ -116,24 +110,11 @@
     "away": "0",
     "home": "0"
    },
-   "fav": "home",
+   "fav": "away",
    "fav_p": 0.51,
    "fpi_fav": "away",
-   "flags": [
-    {
-     "kind": "flip",
-     "side": "home",
-     "sev": "high",
-     "vs_fav": false
-    },
-    {
-     "kind": "weather",
-     "side": "both",
-     "sev": "low",
-     "vs_fav": false
-    }
-   ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "flags": [],
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873130",
@@ -150,10 +131,10 @@
    "fpi_fav": "home",
    "flags": [
     {
-     "kind": "qb",
-     "side": "away",
+     "kind": "ol",
+     "side": "home",
      "sev": "med",
-     "vs_fav": false
+     "vs_fav": true
     },
     {
      "kind": "move",
@@ -162,7 +143,7 @@
      "vs_fav": true
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873128",
@@ -175,7 +156,7 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.551,
+   "fav_p": 0.553,
    "fpi_fav": "home",
    "flags": [
     {
@@ -185,10 +166,10 @@
      "vs_fav": false
     },
     {
-     "kind": "qb",
-     "side": "away",
+     "kind": "ol",
+     "side": "home",
      "sev": "med",
-     "vs_fav": false
+     "vs_fav": true
     },
     {
      "kind": "move",
@@ -209,7 +190,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873134",
@@ -222,15 +203,9 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.724,
+   "fav_p": 0.739,
    "fpi_fav": "home",
    "flags": [
-    {
-     "kind": "qb",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": false
-    },
     {
      "kind": "move",
      "side": "home",
@@ -238,7 +213,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873127",
@@ -251,15 +226,9 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.675,
+   "fav_p": 0.689,
    "fpi_fav": "home",
    "flags": [
-    {
-     "kind": "qb",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": false
-    },
     {
      "kind": "move",
      "side": "home",
@@ -273,7 +242,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873129",
@@ -296,7 +265,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873132",
@@ -309,7 +278,7 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.619,
+   "fav_p": 0.591,
    "fpi_fav": "home",
    "flags": [
     {
@@ -319,7 +288,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873135",
@@ -332,9 +301,15 @@
     "home": "0"
    },
    "fav": "away",
-   "fav_p": 0.666,
+   "fav_p": 0.679,
    "fpi_fav": "away",
    "flags": [
+    {
+     "kind": "qb",
+     "side": "home",
+     "sev": "high",
+     "vs_fav": false
+    },
     {
      "kind": "move",
      "side": "away",
@@ -348,7 +323,7 @@
      "vs_fav": true
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873137",
@@ -361,15 +336,9 @@
     "home": "0"
    },
    "fav": "away",
-   "fav_p": 0.709,
+   "fav_p": 0.727,
    "fpi_fav": "away",
    "flags": [
-    {
-     "kind": "ol",
-     "side": "home",
-     "sev": "med",
-     "vs_fav": false
-    },
     {
      "kind": "move",
      "side": "away",
@@ -383,7 +352,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873136",
@@ -396,15 +365,9 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.64,
+   "fav_p": 0.627,
    "fpi_fav": "home",
    "flags": [
-    {
-     "kind": "unit",
-     "side": "home",
-     "sev": "med",
-     "vs_fav": true
-    },
     {
      "kind": "rest",
      "side": "away",
@@ -412,7 +375,7 @@
      "vs_fav": true
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873138",
@@ -435,6 +398,12 @@
      "vs_fav": false
     },
     {
+     "kind": "new_starters",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
      "kind": "move",
      "side": "home",
      "sev": "med",
@@ -453,7 +422,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   },
   {
    "id": "401873139",
@@ -466,7 +435,7 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.824,
+   "fav_p": 0.818,
    "fpi_fav": "home",
    "flags": [
     {
@@ -479,12 +448,6 @@
      "kind": "qb",
      "side": "home",
      "sev": "high",
-     "vs_fav": true
-    },
-    {
-     "kind": "unit",
-     "side": "home",
-     "sev": "med",
      "vs_fav": true
     },
     {
@@ -506,7 +469,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-16T06:53+00:00"
+   "snapshot": "2026-12-17T18:54+00:00"
   }
  ]
 }
