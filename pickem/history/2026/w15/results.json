@@ -10,21 +10,27 @@
    "home": "GB",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "7",
+    "home": "14"
    },
    "fav": "home",
-   "fav_p": 0.862,
+   "fav_p": 0.874,
    "fpi_fav": "home",
    "flags": [
     {
-     "kind": "qb",
-     "side": "away",
+     "kind": "move",
+     "side": "home",
      "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "weather",
+     "side": "both",
+     "sev": "low",
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873131",
@@ -33,64 +39,12 @@
    "home": "TEN",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "7",
+    "home": "20"
    },
-   "fav": "away",
-   "fav_p": 0.517,
+   "fav": "home",
+   "fav_p": 0.534,
    "fpi_fav": "away",
-   "flags": [
-    {
-     "kind": "ol",
-     "side": "home",
-     "sev": "med",
-     "vs_fav": false
-    }
-   ],
-   "snapshot": "2026-12-18T01:38+00:00"
-  },
-  {
-   "id": "401873130",
-   "kickoff": "2026-12-20T18:00Z",
-   "away": "CLE",
-   "home": "NYG",
-   "winner": null,
-   "score": {
-    "away": "0",
-    "home": "0"
-   },
-   "fav": "home",
-   "fav_p": 0.579,
-   "fpi_fav": "home",
-   "flags": [
-    {
-     "kind": "ol",
-     "side": "home",
-     "sev": "med",
-     "vs_fav": true
-    },
-    {
-     "kind": "move",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": true
-    }
-   ],
-   "snapshot": "2026-12-18T01:38+00:00"
-  },
-  {
-   "id": "401873128",
-   "kickoff": "2026-12-20T18:00Z",
-   "away": "BAL",
-   "home": "PIT",
-   "winner": null,
-   "score": {
-    "away": "0",
-    "home": "0"
-   },
-   "fav": "home",
-   "fav_p": 0.555,
-   "fpi_fav": "home",
    "flags": [
     {
      "kind": "flip",
@@ -112,9 +66,9 @@
     },
     {
      "kind": "fpi",
-     "side": "home",
+     "side": "away",
      "sev": "med",
-     "vs_fav": false
+     "vs_fav": true
     },
     {
      "kind": "weather",
@@ -123,45 +77,63 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
-   "id": "401873134",
+   "id": "401873130",
    "kickoff": "2026-12-20T18:00Z",
-   "away": "NO",
-   "home": "TB",
+   "away": "CLE",
+   "home": "NYG",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "10",
+    "home": "7"
    },
    "fav": "home",
-   "fav_p": 0.736,
+   "fav_p": 0.567,
    "fpi_fav": "home",
    "flags": [
     {
-     "kind": "move",
+     "kind": "new_starters",
      "side": "home",
      "sev": "med",
+     "vs_fav": true
+    },
+    {
+     "kind": "move",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": true
+    },
+    {
+     "kind": "weather",
+     "side": "both",
+     "sev": "low",
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
-   "id": "401873127",
+   "id": "401873128",
    "kickoff": "2026-12-20T18:00Z",
-   "away": "ATL",
-   "home": "WSH",
+   "away": "BAL",
+   "home": "PIT",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "7",
+    "home": "10"
    },
    "fav": "home",
-   "fav_p": 0.686,
+   "fav_p": 0.563,
    "fpi_fav": "home",
    "flags": [
+    {
+     "kind": "flip",
+     "side": "home",
+     "sev": "high",
+     "vs_fav": false
+    },
     {
      "kind": "move",
      "side": "home",
@@ -175,7 +147,65 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
+  },
+  {
+   "id": "401873134",
+   "kickoff": "2026-12-20T18:00Z",
+   "away": "NO",
+   "home": "TB",
+   "winner": null,
+   "score": {
+    "away": "12",
+    "home": "17"
+   },
+   "fav": "home",
+   "fav_p": 0.729,
+   "fpi_fav": "home",
+   "flags": [
+    {
+     "kind": "qb",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "move",
+     "side": "home",
+     "sev": "med",
+     "vs_fav": false
+    }
+   ],
+   "snapshot": "2026-12-20T16:50+00:00"
+  },
+  {
+   "id": "401873127",
+   "kickoff": "2026-12-20T18:00Z",
+   "away": "ATL",
+   "home": "WSH",
+   "winner": null,
+   "score": {
+    "away": "14",
+    "home": "14"
+   },
+   "fav": "home",
+   "fav_p": 0.721,
+   "fpi_fav": "home",
+   "flags": [
+    {
+     "kind": "qb",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "move",
+     "side": "home",
+     "sev": "med",
+     "vs_fav": false
+    }
+   ],
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873129",
@@ -184,27 +214,14 @@
    "home": "CAR",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "13",
+    "home": "31"
    },
    "fav": "away",
-   "fav_p": 0.628,
+   "fav_p": 0.61,
    "fpi_fav": "away",
-   "flags": [
-    {
-     "kind": "qb",
-     "side": "away",
-     "sev": "high",
-     "vs_fav": true
-    },
-    {
-     "kind": "move",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": false
-    }
-   ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "flags": [],
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873132",
@@ -213,21 +230,33 @@
    "home": "HOU",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "13",
+    "home": "3"
    },
    "fav": "home",
-   "fav_p": 0.606,
+   "fav_p": 0.647,
    "fpi_fav": "home",
    "flags": [
     {
-     "kind": "qb",
-     "side": "away",
+     "kind": "ol",
+     "side": "home",
      "sev": "high",
+     "vs_fav": true
+    },
+    {
+     "kind": "move",
+     "side": "home",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "weather",
+     "side": "both",
+     "sev": "low",
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873135",
@@ -240,7 +269,7 @@
     "home": "0"
    },
    "fav": "away",
-   "fav_p": 0.675,
+   "fav_p": 0.66,
    "fpi_fav": "away",
    "flags": [
     {
@@ -262,7 +291,7 @@
      "vs_fav": true
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873137",
@@ -275,7 +304,7 @@
     "home": "0"
    },
    "fav": "away",
-   "fav_p": 0.722,
+   "fav_p": 0.717,
    "fpi_fav": "away",
    "flags": [
     {
@@ -291,7 +320,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873136",
@@ -304,7 +333,7 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.649,
+   "fav_p": 0.657,
    "fpi_fav": "home",
    "flags": [
     {
@@ -314,7 +343,7 @@
      "vs_fav": true
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873138",
@@ -327,8 +356,8 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.647,
-   "fpi_fav": "away",
+   "fav_p": 0.62,
+   "fpi_fav": "home",
    "flags": [
     {
      "kind": "flip",
@@ -355,7 +384,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   },
   {
    "id": "401873124",
@@ -460,9 +489,15 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.823,
+   "fav_p": 0.821,
    "fpi_fav": "home",
    "flags": [
+    {
+     "kind": "qb",
+     "side": "away",
+     "sev": "high",
+     "vs_fav": false
+    },
     {
      "kind": "move",
      "side": "home",
@@ -482,7 +517,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-18T01:38+00:00"
+   "snapshot": "2026-12-20T16:50+00:00"
   }
  ]
 }
