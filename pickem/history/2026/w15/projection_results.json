@@ -1,0 +1,489 @@
+{
+ "season": 2026,
+ "week": 15,
+ "backtest": false,
+ "summary": {
+  "n": 45,
+  "espn": 4.81,
+  "usage": 4.91,
+  "blend": 4.76,
+  "lean": 4.76,
+  "avg": 5.24,
+  "disagreements": 15,
+  "usage_closer": 8,
+  "below_rate": 0.511,
+  "fade": 4,
+  "fade_hit": 2,
+  "boost": 11,
+  "boost_hit": 6
+ },
+ "by_pos": {
+  "QB": {
+   "n": 6,
+   "espn": 8.15,
+   "usage": 8.62,
+   "blend": 8.38,
+   "lean": 8.29,
+   "avg": 7.48,
+   "disagreements": 4,
+   "usage_closer": 2,
+   "below_rate": 0.167,
+   "fade": 1,
+   "fade_hit": 0,
+   "boost": 3,
+   "boost_hit": 2
+  },
+  "RB": {
+   "n": 14,
+   "espn": 3.41,
+   "usage": 2.55,
+   "blend": 2.8,
+   "lean": 3.01,
+   "avg": 3.66,
+   "disagreements": 4,
+   "usage_closer": 3,
+   "below_rate": 0.571,
+   "fade": 1,
+   "fade_hit": 1,
+   "boost": 3,
+   "boost_hit": 2
+  },
+  "WR": {
+   "n": 18,
+   "espn": 5.65,
+   "usage": 6.09,
+   "blend": 5.85,
+   "lean": 5.77,
+   "avg": 6.67,
+   "disagreements": 6,
+   "usage_closer": 3,
+   "below_rate": 0.444,
+   "fade": 2,
+   "fade_hit": 1,
+   "boost": 4,
+   "boost_hit": 2
+  },
+  "TE": {
+   "n": 7,
+   "espn": 2.56,
+   "usage": 3.44,
+   "blend": 2.76,
+   "lean": 2.64,
+   "avg": 2.84,
+   "disagreements": 1,
+   "usage_closer": 0,
+   "below_rate": 0.857,
+   "fade": 0,
+   "fade_hit": 0,
+   "boost": 1,
+   "boost_hit": 0
+  }
+ },
+ "players": [
+  {
+   "id": 4038941,
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "espn": 14.2,
+   "usage": 13.0,
+   "avg": 19.1,
+   "actual": 22.4
+  },
+  {
+   "id": 4612826,
+   "name": "Ladd McConkey",
+   "pos": "WR",
+   "espn": 12.9,
+   "usage": 13.8,
+   "avg": 15.4,
+   "actual": 4.3
+  },
+  {
+   "id": 4685382,
+   "name": "Omarion Hampton",
+   "pos": "RB",
+   "espn": 11.6,
+   "usage": 10.5,
+   "avg": 12.0,
+   "actual": 8.6
+  },
+  {
+   "id": 4429025,
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "espn": 8.6,
+   "usage": 8.2,
+   "avg": 8.4,
+   "actual": 12.2
+  },
+  {
+   "id": 3123076,
+   "name": "David Njoku",
+   "pos": "TE",
+   "espn": 5.7,
+   "usage": 5.1,
+   "avg": 4.3,
+   "actual": 10.8
+  },
+  {
+   "id": 4596334,
+   "name": "Keaton Mitchell",
+   "pos": "RB",
+   "espn": 3.7,
+   "usage": 2.7,
+   "avg": 1.0,
+   "actual": 1.9
+  },
+  {
+   "id": 4595342,
+   "name": "Oronde Gadsden",
+   "pos": "TE",
+   "espn": 2.1,
+   "usage": 2.2,
+   "avg": 3.0,
+   "actual": 1.7
+  },
+  {
+   "id": 4361741,
+   "name": "Brock Purdy",
+   "pos": "QB",
+   "espn": 23.0,
+   "usage": 26.8,
+   "avg": 25.7,
+   "actual": 22.6
+  },
+  {
+   "id": 3117251,
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "espn": 21.4,
+   "usage": 27.1,
+   "avg": 17.9,
+   "actual": 28.2
+  },
+  {
+   "id": 16737,
+   "name": "Mike Evans",
+   "pos": "WR",
+   "espn": 14.4,
+   "usage": 12.7,
+   "avg": 10.2,
+   "actual": 15.6
+  },
+  {
+   "id": 3126486,
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "espn": 14.3,
+   "usage": 20.4,
+   "avg": 16.2,
+   "actual": 9.5
+  },
+  {
+   "id": 3040151,
+   "name": "George Kittle",
+   "pos": "TE",
+   "espn": 14.1,
+   "usage": 13.3,
+   "avg": 14.4,
+   "actual": 13.8
+  },
+  {
+   "id": 15818,
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "espn": 7.5,
+   "usage": 10.1,
+   "avg": 9.7,
+   "actual": 3.3
+  },
+  {
+   "id": 4696044,
+   "name": "Kaelon Black",
+   "pos": "RB",
+   "espn": 6.0,
+   "usage": 5.5,
+   "avg": 5.0,
+   "actual": 9.1
+  },
+  {
+   "id": 3043116,
+   "name": "Demarcus Robinson",
+   "pos": "WR",
+   "espn": 0.7,
+   "usage": 6.0,
+   "avg": 6.8,
+   "actual": 0.0
+  },
+  {
+   "id": 4241478,
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "espn": 14.1,
+   "usage": 9.7,
+   "avg": 17.0,
+   "actual": 19.9
+  },
+  {
+   "id": 4360698,
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "espn": 10.8,
+   "usage": 7.9,
+   "avg": 12.2,
+   "actual": 22.8
+  },
+  {
+   "id": 3929630,
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "espn": 8.3,
+   "usage": 6.1,
+   "avg": 11.0,
+   "actual": 7.6
+  },
+  {
+   "id": 4870795,
+   "name": "Makai Lemon",
+   "pos": "WR",
+   "espn": 7.3,
+   "usage": 5.0,
+   "avg": 7.8,
+   "actual": 10.4
+  },
+  {
+   "id": 4431545,
+   "name": "Will Shipley",
+   "pos": "RB",
+   "espn": 2.3,
+   "usage": 2.1,
+   "avg": 2.1,
+   "actual": 1.7
+  },
+  {
+   "id": 4429013,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "espn": 1.3,
+   "usage": 3.2,
+   "avg": 4.3,
+   "actual": 1.3
+  },
+  {
+   "id": 4430878,
+   "name": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "espn": 21.1,
+   "usage": 18.7,
+   "avg": 26.3,
+   "actual": 17.5
+  },
+  {
+   "id": 4426385,
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "espn": 19.8,
+   "usage": 15.3,
+   "avg": 15.7,
+   "actual": 7.7
+  },
+  {
+   "id": 3912547,
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "espn": 15.1,
+   "usage": 10.8,
+   "avg": 17.1,
+   "actual": 16.7
+  },
+  {
+   "id": 4576297,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "espn": 8.2,
+   "usage": 6.1,
+   "avg": 7.3,
+   "actual": 8.0
+  },
+  {
+   "id": 4887558,
+   "name": "Emanuel Wilson",
+   "pos": "RB",
+   "espn": 7.6,
+   "usage": 10.5,
+   "avg": 10.5,
+   "actual": 11.6
+  },
+  {
+   "id": 4032473,
+   "name": "Rashid Shaheed",
+   "pos": "WR",
+   "espn": 6.3,
+   "usage": 3.1,
+   "avg": 2.4,
+   "actual": 1.8
+  },
+  {
+   "id": 2977187,
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "espn": 5.9,
+   "usage": 3.9,
+   "avg": 8.4,
+   "actual": 16.6
+  },
+  {
+   "id": 3918298,
+   "name": "Josh Allen",
+   "pos": "QB",
+   "espn": 21.5,
+   "usage": 27.9,
+   "avg": 18.1,
+   "actual": 32.5
+  },
+  {
+   "id": 4379399,
+   "name": "James Cook III",
+   "pos": "RB",
+   "espn": 17.8,
+   "usage": 21.4,
+   "avg": 19.4,
+   "actual": 11.5
+  },
+  {
+   "id": 3915416,
+   "name": "DJ Moore",
+   "pos": "WR",
+   "espn": 13.0,
+   "usage": 16.7,
+   "avg": 13.5,
+   "actual": 29.3
+  },
+  {
+   "id": 4373678,
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "espn": 11.5,
+   "usage": 18.3,
+   "avg": 15.7,
+   "actual": 25.0
+  },
+  {
+   "id": 4385690,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "espn": 7.8,
+   "usage": 11.8,
+   "avg": 8.2,
+   "actual": 1.6
+  },
+  {
+   "id": 3915411,
+   "name": "Ty Johnson",
+   "pos": "RB",
+   "espn": 5.9,
+   "usage": 5.3,
+   "avg": 4.9,
+   "actual": 4.4
+  },
+  {
+   "id": 4635008,
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "espn": 4.6,
+   "usage": 6.4,
+   "avg": 2.1,
+   "actual": 11.3
+  },
+  {
+   "id": 3930086,
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "espn": 4.4,
+   "usage": 4.1,
+   "avg": 2.7,
+   "actual": 0.0
+  },
+  {
+   "id": 4429501,
+   "name": "Ray Davis",
+   "pos": "RB",
+   "espn": 2.0,
+   "usage": 1.5,
+   "avg": 0.8,
+   "actual": -0.3
+  },
+  {
+   "id": 4431611,
+   "name": "Caleb Williams",
+   "pos": "QB",
+   "espn": 16.8,
+   "usage": 19.8,
+   "avg": 19.4,
+   "actual": 32.5
+  },
+  {
+   "id": 4259545,
+   "name": "D'Andre Swift",
+   "pos": "RB",
+   "espn": 14.2,
+   "usage": 15.1,
+   "avg": 11.9,
+   "actual": 16.5
+  },
+  {
+   "id": 4431299,
+   "name": "Rome Odunze",
+   "pos": "WR",
+   "espn": 12.8,
+   "usage": 15.5,
+   "avg": 18.9,
+   "actual": 15.2
+  },
+  {
+   "id": 4685278,
+   "name": "Luther Burden III",
+   "pos": "WR",
+   "espn": 12.3,
+   "usage": 12.1,
+   "avg": 8.3,
+   "actual": 21.2
+  },
+  {
+   "id": 4608686,
+   "name": "Kyle Monangai",
+   "pos": "RB",
+   "espn": 9.6,
+   "usage": 14.7,
+   "avg": 10.4,
+   "actual": 12.9
+  },
+  {
+   "id": 2973405,
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "espn": 8.2,
+   "usage": 10.0,
+   "avg": 6.4,
+   "actual": 7.6
+  },
+  {
+   "id": 4685504,
+   "name": "Sam Roush",
+   "pos": "TE",
+   "espn": 6.5,
+   "usage": 4.0,
+   "avg": 3.7,
+   "actual": 5.2
+  },
+  {
+   "id": 4869748,
+   "name": "Zavion Thomas",
+   "pos": "WR",
+   "espn": 4.1,
+   "usage": 4.3,
+   "avg": 6.2,
+   "actual": 1.6
+  }
+ ]
+}
