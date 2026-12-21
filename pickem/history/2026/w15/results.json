@@ -4,57 +4,34 @@
  "complete": false,
  "games": [
   {
-   "id": "401873135",
-   "kickoff": "2026-12-20T21:05Z",
-   "away": "NYJ",
-   "home": "ARI",
+   "id": "401873138",
+   "kickoff": "2026-12-21T01:20Z",
+   "away": "DET",
+   "home": "MIN",
    "winner": null,
    "score": {
-    "away": "17",
-    "home": "0"
+    "away": "10",
+    "home": "7"
    },
-   "fav": "away",
-   "fav_p": 0.661,
-   "fpi_fav": "away",
+   "fav": "home",
+   "fav_p": 0.619,
+   "fpi_fav": "home",
    "flags": [
     {
-     "kind": "qb",
+     "kind": "flip",
      "side": "home",
      "sev": "high",
      "vs_fav": false
     },
     {
-     "kind": "move",
-     "side": "away",
+     "kind": "qb",
+     "side": "home",
      "sev": "med",
-     "vs_fav": false
+     "vs_fav": true
     },
     {
-     "kind": "rest",
-     "side": "home",
-     "sev": "low",
-     "vs_fav": true
-    }
-   ],
-   "snapshot": "2026-12-20T20:08+00:00"
-  },
-  {
-   "id": "401873137",
-   "kickoff": "2026-12-20T21:25Z",
-   "away": "DEN",
-   "home": "LV",
-   "winner": null,
-   "score": {
-    "away": "17",
-    "home": "13"
-   },
-   "fav": "away",
-   "fav_p": 0.71,
-   "fpi_fav": "away",
-   "flags": [
-    {
      "kind": "move",
-     "side": "away",
+     "side": "home",
      "sev": "med",
      "vs_fav": false
     },
@@ -62,33 +39,16 @@
      "kind": "fpi",
      "side": "away",
      "sev": "med",
+     "vs_fav": true
+    },
+    {
+     "kind": "rest",
+     "side": "home",
+     "sev": "low",
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-20T20:08+00:00"
-  },
-  {
-   "id": "401873136",
-   "kickoff": "2026-12-20T21:25Z",
-   "away": "DAL",
-   "home": "LAR",
-   "winner": null,
-   "score": {
-    "away": "13",
-    "home": "7"
-   },
-   "fav": "home",
-   "fav_p": 0.658,
-   "fpi_fav": "home",
-   "flags": [
-    {
-     "kind": "rest",
-     "side": "away",
-     "sev": "low",
-     "vs_fav": true
-    }
-   ],
-   "snapshot": "2026-12-20T20:08+00:00"
+   "snapshot": "2026-12-20T22:45+00:00"
   },
   {
    "id": "401873133",
@@ -346,28 +306,57 @@
    "snapshot": "2026-12-20T16:50+00:00"
   },
   {
-   "id": "401873138",
-   "kickoff": "2026-12-21T01:20Z",
-   "away": "DET",
-   "home": "MIN",
-   "winner": null,
+   "id": "401873135",
+   "kickoff": "2026-12-20T21:05Z",
+   "away": "NYJ",
+   "home": "ARI",
+   "winner": "away",
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "35",
+    "home": "14"
    },
-   "fav": "home",
-   "fav_p": 0.619,
-   "fpi_fav": "home",
+   "fav": "away",
+   "fav_p": 0.661,
+   "fpi_fav": "away",
    "flags": [
     {
-     "kind": "flip",
+     "kind": "qb",
      "side": "home",
      "sev": "high",
      "vs_fav": false
     },
     {
      "kind": "move",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "rest",
      "side": "home",
+     "sev": "low",
+     "vs_fav": true
+    }
+   ],
+   "snapshot": "2026-12-20T20:08+00:00"
+  },
+  {
+   "id": "401873137",
+   "kickoff": "2026-12-20T21:25Z",
+   "away": "DEN",
+   "home": "LV",
+   "winner": "away",
+   "score": {
+    "away": "31",
+    "home": "30"
+   },
+   "fav": "away",
+   "fav_p": 0.71,
+   "fpi_fav": "away",
+   "flags": [
+    {
+     "kind": "move",
+     "side": "away",
      "sev": "med",
      "vs_fav": false
     },
@@ -375,13 +364,30 @@
      "kind": "fpi",
      "side": "away",
      "sev": "med",
-     "vs_fav": true
-    },
+     "vs_fav": false
+    }
+   ],
+   "snapshot": "2026-12-20T20:08+00:00"
+  },
+  {
+   "id": "401873136",
+   "kickoff": "2026-12-20T21:25Z",
+   "away": "DAL",
+   "home": "LAR",
+   "winner": "home",
+   "score": {
+    "away": "23",
+    "home": "30"
+   },
+   "fav": "home",
+   "fav_p": 0.658,
+   "fpi_fav": "home",
+   "flags": [
     {
      "kind": "rest",
-     "side": "home",
+     "side": "away",
      "sev": "low",
-     "vs_fav": false
+     "vs_fav": true
     }
    ],
    "snapshot": "2026-12-20T20:08+00:00"
@@ -489,7 +495,7 @@
     "home": "0"
    },
    "fav": "home",
-   "fav_p": 0.827,
+   "fav_p": 0.822,
    "fpi_fav": "home",
    "flags": [
     {
@@ -517,7 +523,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-20T20:08+00:00"
+   "snapshot": "2026-12-20T22:45+00:00"
   }
  ]
 }
