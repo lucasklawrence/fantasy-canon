@@ -4,46 +4,17 @@
  "complete": false,
  "games": [
   {
-   "id": "401873152",
-   "kickoff": "2026-12-27T21:05Z",
-   "away": "TEN",
-   "home": "LV",
+   "id": "401873154",
+   "kickoff": "2026-12-28T01:20Z",
+   "away": "JAX",
+   "home": "DAL",
    "winner": null,
    "score": {
-    "away": "0",
-    "home": "16"
-   },
-   "fav": "home",
-   "fav_p": 0.563,
-   "fpi_fav": "away",
-   "flags": [
-    {
-     "kind": "new_starters",
-     "side": "home",
-     "sev": "med",
-     "vs_fav": true
-    },
-    {
-     "kind": "fpi",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": true
-    }
-   ],
-   "snapshot": "2026-12-27T20:42+00:00"
-  },
-  {
-   "id": "401873153",
-   "kickoff": "2026-12-27T21:25Z",
-   "away": "SF",
-   "home": "KC",
-   "winner": null,
-   "score": {
-    "away": "6",
-    "home": "13"
+    "away": "20",
+    "home": "17"
    },
    "fav": "away",
-   "fav_p": 0.547,
+   "fav_p": 0.611,
    "fpi_fav": "away",
    "flags": [
     {
@@ -53,7 +24,7 @@
      "vs_fav": false
     },
     {
-     "kind": "new_starters",
+     "kind": "ol",
      "side": "away",
      "sev": "med",
      "vs_fav": true
@@ -63,15 +34,9 @@
      "side": "away",
      "sev": "med",
      "vs_fav": false
-    },
-    {
-     "kind": "rest",
-     "side": "away",
-     "sev": "low",
-     "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-27T20:42+00:00"
+   "snapshot": "2026-12-27T23:13+00:00"
   },
   {
    "id": "401873146",
@@ -266,17 +231,46 @@
    "snapshot": "2026-12-27T17:47+00:00"
   },
   {
-   "id": "401873154",
-   "kickoff": "2026-12-28T01:20Z",
-   "away": "JAX",
-   "home": "DAL",
-   "winner": null,
+   "id": "401873152",
+   "kickoff": "2026-12-27T21:05Z",
+   "away": "TEN",
+   "home": "LV",
+   "winner": "home",
    "score": {
-    "away": "0",
-    "home": "0"
+    "away": "10",
+    "home": "16"
+   },
+   "fav": "home",
+   "fav_p": 0.563,
+   "fpi_fav": "away",
+   "flags": [
+    {
+     "kind": "new_starters",
+     "side": "home",
+     "sev": "med",
+     "vs_fav": true
+    },
+    {
+     "kind": "fpi",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": true
+    }
+   ],
+   "snapshot": "2026-12-27T20:42+00:00"
+  },
+  {
+   "id": "401873153",
+   "kickoff": "2026-12-27T21:25Z",
+   "away": "SF",
+   "home": "KC",
+   "winner": "home",
+   "score": {
+    "away": "9",
+    "home": "20"
    },
    "fav": "away",
-   "fav_p": 0.61,
+   "fav_p": 0.547,
    "fpi_fav": "away",
    "flags": [
     {
@@ -286,7 +280,7 @@
      "vs_fav": false
     },
     {
-     "kind": "ol",
+     "kind": "new_starters",
      "side": "away",
      "sev": "med",
      "vs_fav": true
@@ -295,6 +289,12 @@
      "kind": "move",
      "side": "away",
      "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "rest",
+     "side": "away",
+     "sev": "low",
      "vs_fav": false
     }
    ],
@@ -531,7 +531,7 @@
      "vs_fav": false
     }
    ],
-   "snapshot": "2026-12-27T20:42+00:00"
+   "snapshot": "2026-12-27T23:13+00:00"
   }
  ]
 }

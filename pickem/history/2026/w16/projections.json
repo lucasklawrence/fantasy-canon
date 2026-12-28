@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "generated": "2026-12-27T23:13+00:00",
+ "generated": "2026-12-28T03:09+00:00",
  "players": [
   {
    "id": 4432577,
@@ -3875,11 +3875,11 @@
    "status": "ACTIVE",
    "espn": 26.5,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 31.3,
+   "usage": 31.5,
    "avg": 32.4,
    "targets": 4.6,
    "carries": 22.0,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 3046779,
@@ -3889,11 +3889,11 @@
    "status": "ACTIVE",
    "espn": 17.5,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 19.8,
+   "usage": 20.0,
    "avg": 15.9,
    "targets": 0.0,
    "carries": 3.7,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 4374302,
@@ -3903,11 +3903,11 @@
    "status": "QUESTIONABLE",
    "espn": 15.4,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 17.8,
+   "usage": 18.0,
    "avg": 16.3,
    "targets": 7.9,
    "carries": 0.0,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 4426388,
@@ -3917,11 +3917,11 @@
    "status": "ACTIVE",
    "espn": 14.4,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 18.8,
+   "usage": 18.9,
    "avg": 15.7,
    "targets": 7.5,
    "carries": 0.6,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 4430027,
@@ -3931,11 +3931,11 @@
    "status": "ACTIVE",
    "espn": 9.8,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 12.2,
+   "usage": 12.3,
    "avg": 8.0,
    "targets": 6.3,
    "carries": 0.0,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 5123663,
@@ -3949,7 +3949,7 @@
    "avg": 3.5,
    "targets": 1.4,
    "carries": 0.0,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 4912274,
@@ -3959,11 +3959,11 @@
    "status": "ACTIVE",
    "espn": 2.5,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 7.2,
+   "usage": 7.3,
    "avg": 4.5,
    "targets": 1.8,
    "carries": 6.8,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 4361529,
@@ -3977,7 +3977,7 @@
    "avg": 8.7,
    "targets": 1.0,
    "carries": 15.0,
-   "implied": 28.2
+   "implied": 28.5
   },
   {
    "id": 4595348,
@@ -3987,11 +3987,11 @@
    "status": "ACTIVE",
    "espn": 15.0,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 12.6,
+   "usage": 12.5,
    "avg": 12.8,
    "targets": 7.7,
    "carries": 0.0,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4433970,
@@ -4001,11 +4001,11 @@
    "status": "ACTIVE",
    "espn": 14.7,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 12.1,
+   "usage": 12.0,
    "avg": 11.8,
    "targets": 0.0,
    "carries": 4.1,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4361050,
@@ -4015,11 +4015,11 @@
    "status": "ACTIVE",
    "espn": 13.9,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 14.2,
+   "usage": 14.1,
    "avg": 11.6,
    "targets": 8.0,
    "carries": 0.0,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4696981,
@@ -4029,11 +4029,11 @@
    "status": "ACTIVE",
    "espn": 10.0,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 10.9,
+   "usage": 10.8,
    "avg": 9.6,
    "targets": 1.6,
    "carries": 14.5,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4682648,
@@ -4047,7 +4047,7 @@
    "avg": 7.5,
    "targets": 4.2,
    "carries": 0.0,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4360516,
@@ -4057,11 +4057,11 @@
    "status": "ACTIVE",
    "espn": 7.4,
    "kickoff": "2026-12-29T01:15Z",
-   "usage": 7.5,
+   "usage": 7.4,
    "avg": 10.6,
    "targets": 1.2,
    "carries": 7.8,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 2969939,
@@ -4075,7 +4075,7 @@
    "avg": 2.7,
    "targets": 0.0,
    "carries": 1.3,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4689114,
@@ -4089,7 +4089,7 @@
    "avg": 13.7,
    "targets": 0.0,
    "carries": 4.7,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4040761,
@@ -4103,7 +4103,7 @@
    "avg": 3.8,
    "targets": 0.5,
    "carries": 3.6,
-   "implied": 22.2
+   "implied": 22.0
   },
   {
    "id": 4040655,
@@ -4117,7 +4117,7 @@
    "avg": 3.7,
    "targets": 2.6,
    "carries": 0.2,
-   "implied": 22.2
+   "implied": 22.0
   }
  ]
 }
