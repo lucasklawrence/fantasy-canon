@@ -1,43 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "complete": false,
+ "complete": true,
  "games": [
-  {
-   "id": "401873155",
-   "kickoff": "2026-12-29T01:15Z",
-   "away": "NYG",
-   "home": "DET",
-   "winner": null,
-   "score": {
-    "away": "10",
-    "home": "17"
-   },
-   "fav": "home",
-   "fav_p": 0.733,
-   "fpi_fav": "home",
-   "flags": [
-    {
-     "kind": "new_starters",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": false
-    },
-    {
-     "kind": "unit",
-     "side": "away",
-     "sev": "med",
-     "vs_fav": false
-    },
-    {
-     "kind": "move",
-     "side": "home",
-     "sev": "med",
-     "vs_fav": false
-    }
-   ],
-   "snapshot": "2026-12-28T03:09+00:00"
-  },
   {
    "id": "401873140",
    "kickoff": "2026-12-25T01:15Z",
@@ -538,6 +503,41 @@
     }
    ],
    "snapshot": "2026-12-27T23:13+00:00"
+  },
+  {
+   "id": "401873155",
+   "kickoff": "2026-12-29T01:15Z",
+   "away": "NYG",
+   "home": "DET",
+   "winner": "home",
+   "score": {
+    "away": "10",
+    "home": "17"
+   },
+   "fav": "home",
+   "fav_p": 0.733,
+   "fpi_fav": "home",
+   "flags": [
+    {
+     "kind": "new_starters",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "unit",
+     "side": "away",
+     "sev": "med",
+     "vs_fav": false
+    },
+    {
+     "kind": "move",
+     "side": "home",
+     "sev": "med",
+     "vs_fav": false
+    }
+   ],
+   "snapshot": "2026-12-28T03:09+00:00"
   }
  ]
 }
